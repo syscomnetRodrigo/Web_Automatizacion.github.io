@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casos de Éxito | Eco Agencia IA</title>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        .blog-hero { padding: 150px 32px 80px; background: var(--deep-blue); text-align: center; color: white; }
+        .blog-hero h1 { font-size: 48px; margin-bottom: 20px; }
+        .blog-hero p { color: var(--text-muted); font-size: 18px; max-width: 600px; margin: 0 auto; }
+        .blog-grid { max-width: 1100px; margin: 80px auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; padding: 0 20px; }
+        .blog-card { background: white; border-radius: var(--border-radius); overflow: hidden; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: transform var(--transition-speed); }
+        .blog-card:hover { transform: translateY(-10px); }
+        .blog-img { height: 200px; background: linear-gradient(135deg, var(--light-blue) 0%, var(--primary-blue) 100%); display: flex; align-items: center; justify-content: center; color: white; font-size: 48px; }
+        .blog-content { padding: 30px; }
+        .blog-tag { background: rgba(255, 122, 41, 0.1); color: var(--orange-accent); padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; text-transform: uppercase; }
+        .blog-title { font-size: 22px; margin: 15px 0; font-family: var(--font-heading); color: var(--deep-blue); }
+        .blog-desc { color: var(--text-gray); font-size: 15px; margin-bottom: 20px; }
+        .blog-link { color: var(--primary-blue); font-weight: 700; display: flex; align-items: center; gap: 8px; }
+    </style>
+</head>
+<body>
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo"><i class="fa-solid fa-microchip"></i> EcoAgencia<span>IA</span></a>
+            <nav class="nav-links">
+                <a href="index.html#servicios">Servicios</a>
+                <a href="index.html#beneficios">Beneficios</a>
+                <a href="blog.html">Casos de Éxito</a>
+                <a href="index.html#contacto" class="btn btn-primary">Empezar ahora</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="blog-hero">
+        <div data-aos="fade-up">
+            <h1>Casos de Éxito</h1>
+            <p>Descubre cómo otras empresas están revolucionando sus operaciones e incrementando sus ventas B2B con nuestros agentes de IA.</p>
+        </div>
+    </section>
+
+    <section class="blog-grid">
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="blog-img"><i class="fa-solid fa-bullseye"></i></div>
+            <div class="blog-content">
+                <span class="blog-tag">Lead Gen B2B</span>
+                <h3 class="blog-title">Aumento del 300% en reuniones de ventas para SaaS</h3>
+                <p class="blog-desc">Cómo nuestro agente especializado en web scraping y email frío automatizó por completo la prospección, llenando la agenda de los ejecutivos.</p>
+                <a href="#" class="blog-link">Leer Caso <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+        <div class="blog-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="blog-img" style="background: linear-gradient(135deg, #0A1428 0%, #1F5BFF 100%);"><i class="fa-solid fa-brain"></i></div>
+            <div class="blog-content">
+                <span class="blog-tag">RAG Corporativo</span>
+                <h3 class="blog-title">Reducción del 80% en tiempos de onboarding</h3>
+                <p class="blog-desc">Implementación de un asistente virtual que lee toda la documentación interna de la empresa y responde dudas de empleados al instante.</p>
+                <a href="#" class="blog-link">Leer Caso <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="logo"><i class="fa-solid fa-microchip"></i> EcoAgencia<span>IA</span></a>
+                <p>Transformación y Automatización Empresarial</p>
+            </div>
+        </div>
+        <div class="footer-bottom"><p>&copy; 2026 Eco Agencia IA. Todos los derechos reservados.</p></div>
+    </footer>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init({ duration: 800, once: true, offset: 50 });</script>
+</body>
+</html>
